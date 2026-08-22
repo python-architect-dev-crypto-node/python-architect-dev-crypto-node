@@ -1,16 +1,16 @@
-## Hi there 👋
+### Hi there 👋 I am a Backend Engineer & System Architect
 
-<!--
-**python-architect-dev-crypto-node/python-architect-dev-crypto-node** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+Specializing in designing high-reliability, event-driven backend systems, clean architecture, and modular Web3 monitoring infrastructures. 
 
-Here are some ideas to get you started:
+#### 🚀 Core Expertise & Tech Stack
+* **Architecture:** Clean Architecture, Hexagonal Design, Domain-Driven Design, Strict Layer Isolation.
+* **Backend & Tooling:** Python, AST Inspection & Architecture Guard Tests, Pytest, Git.
+* **Web3 & Blockchain:** EVM & BSC networks, JSON-RPC integration, Event Normalization, Whale Filtering Pipelines.
+* **Reliability & Data Integrity:** Idempotency, Content Fingerprinting, Finite State Machines, Intelligent Retry Policies (`RETRYABLE` / `PERMANENT`).
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+#### 🛠️ What I Build
+* Production-grade crypto monitoring and alert engines with zero-loss delivery pipelines.
+* Self-guarding codebases protected by automated architecture test suites.
+* Fault-tolerant microservices and asynchronous backend workflows.
+
+*Focused on writing clean, robust code and delivering enterprise-level reliability.*
